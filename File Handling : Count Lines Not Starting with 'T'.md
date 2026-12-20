@@ -1,4 +1,4 @@
-<img width="868" height="892" alt="image" src="https://github.com/user-attachments/assets/5cb5d678-5c6e-4421-acb7-4e1d5f7f6bf6" /># File Handling in Python: Count Lines Not Starting with 'T'
+
 
 ## 🎯 Aim
 To write a Python program that counts the number of lines in a text file `story.txt` that do **not** start with the alphabet `'T'`.
